@@ -36,9 +36,9 @@
 
                         <img src="images/bread.jpg" alt="Loaf of bread">
 
-                        <h3>Bread</h3>
+                        <span class="product-name">Bread</span>
 
-                        <p>$3.49</p>
+                        <span class="product-price">$3.49</span>
 
                     </button>
 
@@ -50,9 +50,9 @@
 
                         <img src="images/eggs.jpg" alt="cart of eggs">
 
-                        <h3>Eggs</h3>
+                        <span class="product-name">Eggs</span>
 
-                        <p>$4.29</p>
+                        <span class="product-price">$4.29</span>
 
                     </button>
 
@@ -64,9 +64,9 @@
 
                         <img src="images/yogurt.jpg" alt="yogurt bowl">
 
-                        <h3>Yogurt</h3>
+                        <span class="product-name">Yogurt</span>
 
-                        <p>$5.29</p>
+                        <span class="product-price">$5.29</span>
 
                     </button>
 
@@ -78,9 +78,9 @@
 
                         <img src="images/pasta.jpg" alt="pasta noodles">
 
-                        <h3>Pasta</h3>
+                        <span class="product-name">Pasta</span>
 
-                        <p>$5.99</p>
+                        <span class="product-price">$5.99</span>
 
                     </button>
 
@@ -92,9 +92,9 @@
 
                         <img src="images/potatos.jpg" alt="sack of potatos">
 
-                        <h3>Potatos</h3>
+                        <span class="product-name">Potatos</span>
 
-                        <p>$5.99</p>
+                        <span class="product-price">$5.99</span>
 
                     </button>
 
@@ -106,9 +106,9 @@
 
                         <img src="images/butter.jpg" alt="sicks of butter">
 
-                        <h3>Butter</h3>
+                        <span class="product-name">Butter</span>
 
-                        <p>$5.49</p>
+                        <span class="product-price">$5.49</span>
 
                     </button>
 
@@ -120,9 +120,9 @@
 
                         <img src="images/bananas.jpg" alt="bunch of bananas">
 
-                        <h3>Bananas</h3>
+                        <span class="product-name">Bananas</span>
 
-                        <p>$2.99</p>
+                        <span class="product-price">$2.99</span>
 
                     </button>
 
@@ -134,9 +134,9 @@
 
                         <img src="images/milk.jpg" alt="cartons of milk">
 
-                        <h3>Milk</h3>
+                        <span class="product-name">Milk</span>
 
-                        <p>$4.99</p>
+                        <span class="product-price">$4.99</span>
 
                     </button>
 
@@ -149,9 +149,9 @@
                 <!-- Selected product and quantity controls -->
                 <div class="quantity-section" id="quantity-section" hidden>
 
-                    <h3 id="selected-product-name">
+                    <h2 id="selected-product-name">
                         Selected Product
-                    </h3>
+                    </h2>
 
                     <label for="product-quantity">Quantity:</label>
 
@@ -199,11 +199,11 @@
 
                 </div>
 
-                <p id="budget-message" aria-live="polite" hidden>
+                <p id="success-budget-message" aria-live="polite" hidden>
                     Your budget was successfully added!
                 </p>
 
-                <p id="budget-message" aria-live="polite" hidden>
+                <p id="error-budget-message" aria-live="polite" hidden>
                     Please type in a valid budget amount.
                 </p>
 
@@ -228,7 +228,7 @@
 
                 <p id="cart-message" aria-live="polite"></p>
 
-                <div id="cart-items">
+                <div id="empty-cart">
                     <p id="empty-cart-message">Your cart is currently empty.</p>
                 </div>
             </section>
