@@ -1,13 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GroceryBuddy</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+    <!-- Top Banner Image -->
+    <div class="top-banner">
+        <img src="images/banner.jpg" alt="GroceryBuddy banner">
+    </div>
     
+    <!-- Header -->
+    <header>
+        <h1>GroceryBuddy</h1>
+        <button type="button" id="reset-data">Reset Data</button>
+    </header>
+
+    <!-- Main Application -->
+    <main class="app-layout">
+
+        <!-- Grocery Collection -->
+        <section class="grocery-section">
+            <h2>Grocery Collection</h2>
+
+            <div class="product-grid">
+
+                <!-- Product cards will go here -->
+                <article class="product-card-1">
+
+                    <button type="button" class="product-select" data-product="bread">
+
+                        <img src="images/bread.jpg" alt="Loaf of bread">
+
+                        <h3>Bread</h3>
+
+                        <p>$3.49</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-2">
+
+                    <button type="button" class="product-select" data-product="eggs">
+
+                        <img src="images/eggs.jpg" alt="cart of eggs">
+
+                        <h3>Eggs</h3>
+
+                        <p>$4.29</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-3">
+
+                    <button type="button" class="product-select" data-product="yogurt">
+
+                        <img src="images/yogurt.jpg" alt="yogurt bowl">
+
+                        <h3>Yogurt</h3>
+
+                        <p>$5.29</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-4">
+
+                    <button type="button" class="product-select" data-product="pasta">
+
+                        <img src="images/pasta.jpg" alt="pasta noodles">
+
+                        <h3>Pasta</h3>
+
+                        <p>$5.99</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-5">
+
+                    <button type="button" class="product-select" data-product="potatos">
+
+                        <img src="images/potatos.jpg" alt="sack of potatos">
+
+                        <h3>Potatos</h3>
+
+                        <p>$5.99</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-6">
+
+                    <button type="button" class="product-select" data-product="butter">
+
+                        <img src="images/butter.jpg" alt="sicks of butter">
+
+                        <h3>Butter</h3>
+
+                        <p>$5.49</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-7">
+
+                    <button type="button" class="product-select" data-product="bananas">
+
+                        <img src="images/bananas.jpg" alt="bunch of bananas">
+
+                        <h3>Bananas</h3>
+
+                        <p>$2.99</p>
+
+                    </button>
+
+                </article>
+
+                <article class="product-card-8">
+
+                    <button type="button" class="product-select" data-product="milk">
+
+                        <img src="images/milk.jpg" alt="cartons of milk">
+
+                        <h3>Milk</h3>
+
+                        <p>$4.99</p>
+
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- Quantity Controls -->
+            <div class="quantity-section">
+                <!-- Selected product and quantity controls -->
+                <div class="quantity-section" id="quantity-section" hidden>
+
+                    <h3 id="selected-product-name">
+                        Selected Product
+                    </h3>
+
+                    <label for="product-quantity">Quantity:</label>
+
+                    <div class="quantity-controls">
+
+                        <button type="button" id="decrease-quantity">
+                            -
+                        </button>
+
+                        <input type="number" id="product-quantity" value="1" min="1">
+
+                        <button type="button" id="increase-quantity">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <!-- Budget Tracker -->
+            <section class="budget-section">
+                <h2>Budget</h2>
+
+                <p id="budget-amount"></p>
+
+                <label for="budget-input">Enter your budget:</label>
+
+                <input type="number" id="budget-input" min="1" step="1" placeholder="Enter amount">
+
+                <div class="budget-buttons">
+
+                    <button type="button" id="save-budget">
+                        Save
+                    </button>
+
+                    <button type="button" id="remove-budget">
+                        Remove
+                    </button>
+
+                </div>
+
+                <p id="budget-message" aria-live="polite">
+                    Your budget was successfully added!
+                </p>
+
+                <p id="budget-message" aria-live="polite">
+                    Please type in a valid budget amount.
+                </p>
+
+                <!-- Budget controls go here -->
+
+            </section>
+
+            <!-- Add to Cart -->
+            <button type="button" id="add-to-cart">
+                Add to Cart
+            </button>
+
+            <!-- Shopping Cart -->
+            <section class="cart-section">
+                <h2>Your Cart</h2>
+
+                <div id="cart-items"></div>
+
+                <button type="button" class="remove-item">
+                    Remove
+                </button>
+
+                <p id="cart-message" aria-live="polite"></p>
+
+                <div id="cart-items">
+                    <p id="empty-cart-message">Your cart is currently empty.</p>
+                </div>
+            </section>
+
+            <!-- Total Cost -->
+            <section class="total-section">
+                <h2>Total</h2>
+
+                <p id="total-cost"></p>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+
     <script src="script.js"></script>
 </body>
+
 </html>
