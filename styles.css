@@ -30,9 +30,25 @@ button {
     cursor: pointer;
 }
 
-/* =========================
-   TOP BANNER IMAGE
-========================= */
+/* Keyboard Focus */
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #315f85;
+    outline-offset: 3px;
+}
+
+/* Hover Effects */
+
+.product-select:hover {
+    background-color: #a9cce5;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* top banner image */
 
 .top-banner {
     width: 100%;
@@ -47,9 +63,7 @@ button {
     border-radius: 10px;
 }
 
-/* =========================
-   HEADER
-========================= */
+/* header */
 
 header {
     display: flex;
