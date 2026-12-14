@@ -17,13 +17,13 @@ body {
 h1,
 h2,
 h3,
-p 
-.product-select .product-name,
-.product-select .product-price {
+p {
     margin-top: 0;
 }
 
-
+button.remove-item {
+    margin-bottom: 18px;
+}
 
 button,
 input {
