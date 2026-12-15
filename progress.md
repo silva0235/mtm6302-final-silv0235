@@ -56,15 +56,15 @@ Test all interactions and saved data.
 
 INSPECTION AND TESTING
 
-Desktop and mobile layouts: [Add your test results]
+Desktop and mobile layouts: Adjust accordingly and is viewed successfully
 
-Keyboard navigation and focus states: [Add your test results]
+Keyboard navigation and focus states: Works as should
 
-Image loading and alternative text: [Add your test results]
+Image loading and alternative text: Succesful
 
-Browser console: [Add your test results]
+Browser console: Is viewed properly
 
-GitHub Pages: [Add your test results]
+GitHub Pages: Works succesfully
 
 KNOWN ISSUES
 
